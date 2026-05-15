@@ -1,0 +1,522 @@
+(function (cjs, an) {
+
+var p; // shortcut to reference prototypes
+var lib={};var ss={};var img={};
+lib.ssMetadata = [
+		{name:"index_atlas_1", frames: [[0,0,1920,1323]]},
+		{name:"index_atlas_2", frames: [[0,1069,1350,900],[0,0,1600,1067]]},
+		{name:"index_atlas_3", frames: [[0,833,960,960],[0,0,1440,831]]}
+];
+
+
+(lib.AnMovieClip = function(){
+	this.actionFrames = [];
+	this.ignorePause = false;
+	this.gotoAndPlay = function(positionOrLabel){
+		cjs.MovieClip.prototype.gotoAndPlay.call(this,positionOrLabel);
+	}
+	this.play = function(){
+		cjs.MovieClip.prototype.play.call(this);
+	}
+	this.gotoAndStop = function(positionOrLabel){
+		cjs.MovieClip.prototype.gotoAndStop.call(this,positionOrLabel);
+	}
+	this.stop = function(){
+		cjs.MovieClip.prototype.stop.call(this);
+	}
+}).prototype = p = new cjs.MovieClip();
+// symbols:
+
+
+
+(lib.Bitmap1 = function() {
+	this.initialize(ss["index_atlas_3"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap2 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap5 = function() {
+	this.initialize(ss["index_atlas_3"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap6 = function() {
+	this.initialize(ss["index_atlas_2"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap7 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Symbol2 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap2();
+	this.instance.setTransform(7680,0,1.4219,0.9727);
+
+	this.instance_1 = new lib.Bitmap7();
+	this.instance_1.setTransform(5760,0,1,0.6617);
+
+	this.instance_2 = new lib.Bitmap6();
+	this.instance_2.setTransform(3840,0,1.2,0.8204);
+
+	this.instance_3 = new lib.Bitmap5();
+	this.instance_3.setTransform(1920,0,1.3331,1.0534);
+
+	this.instance_4 = new lib.Bitmap2();
+	this.instance_4.setTransform(0,0,1.4219,0.9727);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_4},{t:this.instance_3},{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,9599.6,875.4);
+
+
+(lib.btn5 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.text = new cjs.Text("Contacto ", "70px 'Microsoft Sans Serif'", "#FFFFFF");
+	this.text.lineHeight = 81;
+	this.text.lineWidth = 289;
+	this.text.parent = this;
+	this.text.setTransform(2,2);
+
+	this.timeline.addTween(cjs.Tween.get(this.text).wait(1).to({color:"#009900"},0).wait(1).to({color:"#FFFFFF"},0).wait(2));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,293,83.6);
+
+
+(lib.btn4 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.text = new cjs.Text("Nosotros ", "70px 'Microsoft Sans Serif'", "#FFFFFF");
+	this.text.lineHeight = 81;
+	this.text.lineWidth = 289;
+	this.text.parent = this;
+	this.text.setTransform(2,2);
+
+	this.timeline.addTween(cjs.Tween.get(this.text).wait(1).to({color:"#009900"},0).wait(1).to({color:"#FFFFFF"},0).wait(2));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,293,83.6);
+
+
+(lib.btn3 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.text = new cjs.Text("Proyectos", "70px 'Microsoft Sans Serif'", "#FFFFFF");
+	this.text.lineHeight = 81;
+	this.text.lineWidth = 332;
+	this.text.parent = this;
+	this.text.setTransform(2,2);
+
+	this.timeline.addTween(cjs.Tween.get(this.text).wait(1).to({color:"#009900"},0).wait(1).to({color:"#FFFFFF"},0).wait(2));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,336.2,89.4);
+
+
+(lib.btn2 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.text = new cjs.Text("Servicios", "70px 'Microsoft Sans Serif'", "#FFFFFF");
+	this.text.lineHeight = 81;
+	this.text.lineWidth = 294;
+	this.text.parent = this;
+	this.text.setTransform(2,2);
+
+	this.timeline.addTween(cjs.Tween.get(this.text).wait(1).to({color:"#009900"},0).wait(1).to({color:"#FFFFFF"},0).wait(2));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,297.8,83.3);
+
+
+(lib.btn1 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap1();
+	this.instance.setTransform(10.05,1.55,0.1453,0.1376);
+
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#FFFFFF").s().p("AoyHhQjpjIgBkZQABkYDpjIQDpjHFJAAQFKAADpDHQDqDIAAEYQAAEZjqDIQjpDHlKgBQlJABjpjHg");
+	this.shape.setTransform(79.65,67.95);
+
+	this.shape_1 = new cjs.Shape();
+	this.shape_1.graphics.f("#00FF48").s().p("AoyHhQjpjIgBkZQABkYDpjIQDpjHFJAAQFKAADpDHQDqDIAAEYQAAEZjqDIQjpDHlKgBQlJABjpjHg");
+	this.shape_1.setTransform(79.65,67.95);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape},{t:this.instance}]}).to({state:[{t:this.shape_1},{t:this.instance}]},1).to({state:[{t:this.shape},{t:this.instance}]},1).to({state:[{t:this.shape},{t:this.instance}]},1).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,159.3,135.9);
+
+
+(lib.Symbol1 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Symbol2("synched",0);
+	this.instance.setTransform(4799.8,437.7,1,1,0,0,0,4799.8,437.7);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(51).to({startPosition:0},0).to({x:2872.45},18).wait(44).to({x:2882},0).to({x:958.6},16).wait(50).to({x:954.1},0).to({x:-960.7},20).wait(44).to({x:-960.65},0).to({x:-2879.8},22).wait(33));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-7679.6,0,17279.2,875.4);
+
+
+// stage content:
+(lib.index = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	this.actionFrames = [0];
+	this.isSingleFrame = false;
+	// timeline functions:
+	this.frame_0 = function() {
+		if(this.isSingleFrame) {
+			return;
+		}
+		if(this.totalFrames == 1) {
+			this.isSingleFrame = true;
+		}
+		var _this = this;
+		/*
+		Clicking on the specified symbol instance executes a function.
+		*/
+		_this.btn2.on('click', function(){
+		/*
+		Loads the URL in a new browser window.
+		*/
+		window.open('servicios.html', '_self');
+		});
+		
+		
+		var _this = this;
+		/*
+		Clicking on the specified symbol instance executes a function.
+		*/
+		_this.btn3.on('click', function(){
+		/*
+		Loads the URL in a new browser window.
+		*/
+		window.open('proyectos.html', '_self');
+		});
+		
+		
+		var _this = this;
+		/*
+		Clicking on the specified symbol instance executes a function.
+		*/
+		_this.btn1.on('click', function(){
+		/*
+		Loads the URL in a new browser window.
+		*/
+		window.open('index.html', '_self');
+		});
+		
+		
+		var _this = this;
+		/*
+		Clicking on the specified symbol instance executes a function.
+		*/
+		_this.btn4.on('click', function(){
+		/*
+		Loads the URL in a new browser window.
+		*/
+		window.open('nosotros.html', '_self');
+		});
+		
+		
+		var _this = this;
+		/*
+		Clicking on the specified symbol instance executes a function.
+		*/
+		_this.btn5.on('click', function(){
+		/*
+		Loads the URL in a new browser window.
+		*/
+		window.open('contacto.html', '_self');
+		});
+	}
+
+	// actions tween:
+	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1));
+
+	// Layer_1
+	this.btn5 = new lib.btn5();
+	this.btn5.name = "btn5";
+	this.btn5.setTransform(1715.05,92.6,1,1,0,0,0,146.5,41.8);
+	new cjs.ButtonHelper(this.btn5, 0, 1, 2, false, new lib.btn5(), 3);
+
+	this.btn4 = new lib.btn4();
+	this.btn4.name = "btn4";
+	this.btn4.setTransform(1321.5,92.6,1,1,0,0,0,146.5,41.8);
+	new cjs.ButtonHelper(this.btn4, 0, 1, 2, false, new lib.btn4(), 3);
+
+	this.btn3 = new lib.btn3();
+	this.btn3.name = "btn3";
+	this.btn3.setTransform(620.7,95.4,1,1,0,0,0,168.1,44.6);
+	new cjs.ButtonHelper(this.btn3, 0, 1, 2, false, new lib.btn3(), 3);
+
+	this.btn2 = new lib.btn2();
+	this.btn2.name = "btn2";
+	this.btn2.setTransform(201.95,92.7,1,1,0,0,0,148.9,41.6);
+	new cjs.ButtonHelper(this.btn2, 0, 1, 2, false, new lib.btn2(), 3);
+
+	this.btn1 = new lib.btn1();
+	this.btn1.name = "btn1";
+	this.btn1.setTransform(961.65,93.45,1,1,0,0,0,79.7,68);
+	new cjs.ButtonHelper(this.btn1, 0, 1, 2, false, new lib.btn1(), 3);
+
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f().s("rgba(50,50,50,0)").ss(1,1,1).p("EBRjACLQAAEajqDHQjpDHlKAAQlKAAjpjHQjpjHAAkaQAAkYDpjHQDpjHFKAAQFKAADpDHQDqDHAAEYgEhRJAMcIgZABIAA5PIAZAA");
+	this.shape.setTransform(519.4,79.475);
+
+	this.shape_1 = new cjs.Shape();
+	this.shape_1.graphics.f("#006600").s().p("EiV/AQLIAAnGIAA5PIAAgBMEr/AAAMAAAAgWgAojosQjpDHAAEaQAAEYDpDHQDqDHFJAAQFKAADpjHQDpjHAAkYQAAkajpjHQjpjHlKAAQlJAAjqDHg");
+	this.shape_1.setTransform(960.025,101.05);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape},{t:this.btn1},{t:this.btn2},{t:this.btn3},{t:this.btn4},{t:this.btn5}]}).wait(1));
+
+	// Layer_2
+	this.instance = new lib.Symbol1();
+	this.instance.setTransform(959.8,642.7,1,1,0,0,0,959.8,437.7);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new lib.AnMovieClip();
+p.nominalBounds = new cjs.Rectangle(956.6,536.6,8643,543.8000000000001);
+// library properties:
+lib.properties = {
+	id: '4DC43854D6EE174C9427500A801E85D2',
+	width: 1920,
+	height: 1080,
+	fps: 30,
+	color: "#FFFFFF",
+	opacity: 1.00,
+	manifest: [
+		{src:"images/index_atlas_1.png?1778865686288", id:"index_atlas_1"},
+		{src:"images/index_atlas_2.png?1778865686288", id:"index_atlas_2"},
+		{src:"images/index_atlas_3.png?1778865686288", id:"index_atlas_3"}
+	],
+	preloads: []
+};
+
+
+
+// bootstrap callback support:
+
+(lib.Stage = function(canvas) {
+	createjs.Stage.call(this, canvas);
+}).prototype = p = new createjs.Stage();
+
+p.setAutoPlay = function(autoPlay) {
+	this.tickEnabled = autoPlay;
+}
+p.play = function() { this.tickEnabled = true; this.getChildAt(0).gotoAndPlay(this.getTimelinePosition()) }
+p.stop = function(ms) { if(ms) this.seek(ms); this.tickEnabled = false; }
+p.seek = function(ms) { this.tickEnabled = true; this.getChildAt(0).gotoAndStop(lib.properties.fps * ms / 1000); }
+p.getDuration = function() { return this.getChildAt(0).totalFrames / lib.properties.fps * 1000; }
+
+p.getTimelinePosition = function() { return this.getChildAt(0).currentFrame / lib.properties.fps * 1000; }
+
+an.bootcompsLoaded = an.bootcompsLoaded || [];
+if(!an.bootstrapListeners) {
+	an.bootstrapListeners=[];
+}
+
+an.bootstrapCallback=function(fnCallback) {
+	an.bootstrapListeners.push(fnCallback);
+	if(an.bootcompsLoaded.length > 0) {
+		for(var i=0; i<an.bootcompsLoaded.length; ++i) {
+			fnCallback(an.bootcompsLoaded[i]);
+		}
+	}
+};
+
+an.compositions = an.compositions || {};
+an.compositions['4DC43854D6EE174C9427500A801E85D2'] = {
+	getStage: function() { return exportRoot.stage; },
+	getLibrary: function() { return lib; },
+	getSpriteSheet: function() { return ss; },
+	getImages: function() { return img; }
+};
+
+an.compositionLoaded = function(id) {
+	an.bootcompsLoaded.push(id);
+	for(var j=0; j<an.bootstrapListeners.length; j++) {
+		an.bootstrapListeners[j](id);
+	}
+}
+
+an.getComposition = function(id) {
+	return an.compositions[id];
+}
+
+
+an.makeResponsive = function(isResp, respDim, isScale, scaleType, domContainers) {		
+	var lastW, lastH, lastS=1;		
+	window.addEventListener('resize', resizeCanvas);		
+	resizeCanvas();		
+	function resizeCanvas() {			
+		var w = lib.properties.width, h = lib.properties.height;			
+		var iw = window.innerWidth, ih=window.innerHeight;			
+		var pRatio = window.devicePixelRatio || 1, xRatio=iw/w, yRatio=ih/h, sRatio=1;			
+		if(isResp) {                
+			if((respDim=='width'&&lastW==iw) || (respDim=='height'&&lastH==ih)) {                    
+				sRatio = lastS;                
+			}				
+			else if(!isScale) {					
+				if(iw<w || ih<h)						
+					sRatio = Math.min(xRatio, yRatio);				
+			}				
+			else if(scaleType==1) {					
+				sRatio = Math.min(xRatio, yRatio);				
+			}				
+			else if(scaleType==2) {					
+				sRatio = Math.max(xRatio, yRatio);				
+			}			
+		}
+		domContainers[0].width = w * pRatio * sRatio;			
+		domContainers[0].height = h * pRatio * sRatio;
+		domContainers.forEach(function(container) {				
+			container.style.width = w * sRatio + 'px';				
+			container.style.height = h * sRatio + 'px';			
+		});
+		stage.scaleX = pRatio*sRatio;			
+		stage.scaleY = pRatio*sRatio;
+		lastW = iw; lastH = ih; lastS = sRatio;            
+		stage.tickOnUpdate = false;            
+		stage.update();            
+		stage.tickOnUpdate = true;		
+	}
+}
+an.handleSoundStreamOnTick = function(event) {
+	if(!event.paused){
+		var stageChild = stage.getChildAt(0);
+		if(!stageChild.paused || stageChild.ignorePause){
+			stageChild.syncStreamSounds();
+		}
+	}
+}
+an.handleFilterCache = function(event) {
+	if(!event.paused){
+		var target = event.target;
+		if(target){
+			if(target.filterCacheList){
+				for(var index = 0; index < target.filterCacheList.length ; index++){
+					var cacheInst = target.filterCacheList[index];
+					if((cacheInst.startFrame <= target.currentFrame) && (target.currentFrame <= cacheInst.endFrame)){
+						cacheInst.instance.cache(cacheInst.x, cacheInst.y, cacheInst.w, cacheInst.h);
+					}
+				}
+			}
+		}
+	}
+}
+
+
+})(createjs = createjs||{}, AdobeAn = AdobeAn||{});
+var createjs, AdobeAn;
